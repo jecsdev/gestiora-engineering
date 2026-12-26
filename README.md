@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/gestiora.webp" width="88" alt="Gestiora">
+  <img src="assets/cover.png" width="100%" alt="Gestiora — Every week, a new story. Privacy-first pregnancy tracking.">
 </p>
 
 <h1 align="center">Gestiora</h1>
